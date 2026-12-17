@@ -1,0 +1,31 @@
+/* 1. توحيد حجم صور السلايدر العلوي (Carousel) */
+#heroCarousel .carousel-item img {
+  height: 550px;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* 2. توحيد حجم صور بطاقات قائمة الطعام (Menu Cards) */
+#menu .card-img-top {
+  height: 220px;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* 3. ضبط حجم صورة قسم "من نحن" (About) */
+.about-img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* 4. جعل الأحجام متجاوبة على شاشات الجوال */
+@media (max-width: 768px) {
+  #heroCarousel .carousel-item img {
+    height: 320px;
+  }
+  .about-img {
+    height: 280px;
+  }
+}
